@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T18:56:59.379854+00:00",
+  "fetched_at": "2026-12-06T18:51:45.591811+00:00",
   "commodities": {
     "copper": {
       "ticker": "HG=F",
@@ -11,8 +11,8 @@
       "as_of": "2026-12-04T21:59:41+00:00",
       "ytd_base": 5.639999866485596,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 5.381999969482422,
-      "yoy_base_date": "2025-12-05"
+      "yoy_base": 5.364500045776367,
+      "yoy_base_date": "2025-12-08"
     },
     "aluminum": {
       "ticker": "ALI=F",
@@ -24,8 +24,8 @@
       "as_of": "2026-12-04T21:49:59+00:00",
       "ytd_base": 2938.0,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 2861.0,
-      "yoy_base_date": "2025-12-05"
+      "yoy_base": 2837.25,
+      "yoy_base_date": "2025-12-08"
     },
     "steel": {
       "ticker": "HRC=F",
@@ -38,7 +38,7 @@
       "ytd_base": 940.0,
       "ytd_base_date": "2026-01-02",
       "yoy_base": 908.0,
-      "yoy_base_date": "2025-12-05"
+      "yoy_base_date": "2025-12-08"
     },
     "crude_oil": {
       "ticker": "CL=F",
@@ -50,8 +50,8 @@
       "as_of": "2026-12-04T21:59:58+00:00",
       "ytd_base": 57.31999969482422,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 60.08000183105469,
-      "yoy_base_date": "2025-12-05"
+      "yoy_base": 58.880001068115234,
+      "yoy_base_date": "2025-12-08"
     },
     "natural_gas": {
       "ticker": "NG=F",
@@ -63,8 +63,8 @@
       "as_of": "2026-12-04T21:59:57+00:00",
       "ytd_base": 3.618000030517578,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 5.289000034332275,
-      "yoy_base_date": "2025-12-05"
+      "yoy_base": 4.9120001792907715,
+      "yoy_base_date": "2025-12-08"
     },
     "shipping": {
       "ticker": "BDRY",
