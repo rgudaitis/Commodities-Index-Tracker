@@ -1,83 +1,83 @@
 {
-  "fetched_at": "2026-12-11T03:49:58.908533+00:00",
+  "fetched_at": "2026-12-12T03:42:05.688759+00:00",
   "commodities": {
     "copper": {
       "ticker": "HG=F",
       "label": "Copper",
       "unit": "$/lb",
       "group": "metals",
-      "price": 5.486,
+      "price": 5.464,
       "prev_close": 5.474999904632568,
-      "as_of": "2026-12-11T03:39:53+00:00",
+      "as_of": "2026-12-11T21:59:58+00:00",
       "ytd_base": 5.639999866485596,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 5.427000045776367,
-      "yoy_base_date": "2025-12-11"
+      "yoy_base": 5.2835001945495605,
+      "yoy_base_date": "2025-12-12"
     },
     "aluminum": {
       "ticker": "ALI=F",
       "label": "Aluminum",
       "unit": "$/ton",
       "group": "metals",
-      "price": 2743.25,
+      "price": 2791.0,
       "prev_close": 2875.75,
-      "as_of": "2026-12-11T02:05:50+00:00",
+      "as_of": "2026-12-11T19:36:57+00:00",
       "ytd_base": 2938.0,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 2825.0,
-      "yoy_base_date": "2025-12-11"
+      "yoy_base": 2788.0,
+      "yoy_base_date": "2025-12-12"
     },
     "steel": {
       "ticker": "HRC=F",
       "label": "Steel (HRC)",
       "unit": "$/ton",
       "group": "metals",
-      "price": 1454.0,
+      "price": 1452.0,
       "prev_close": 1418.0,
-      "as_of": "2026-12-11T03:25:27+00:00",
+      "as_of": "2026-12-11T21:49:59+00:00",
       "ytd_base": 940.0,
       "ytd_base_date": "2026-01-02",
       "yoy_base": 907.0,
-      "yoy_base_date": "2025-12-11"
+      "yoy_base_date": "2025-12-12"
     },
     "crude_oil": {
       "ticker": "CL=F",
       "label": "Crude Oil (WTI)",
       "unit": "$/bbl",
       "group": "energy",
-      "price": 80.13,
+      "price": 77.2,
       "prev_close": 81.91000366210938,
-      "as_of": "2026-12-11T03:39:53+00:00",
+      "as_of": "2026-12-11T21:59:58+00:00",
       "ytd_base": 57.31999969482422,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 57.599998474121094,
-      "yoy_base_date": "2025-12-11"
+      "yoy_base": 57.439998626708984,
+      "yoy_base_date": "2025-12-12"
     },
     "natural_gas": {
       "ticker": "NG=F",
       "label": "Natural Gas",
       "unit": "$/MMBtu",
       "group": "energy",
-      "price": 4.033,
+      "price": 4.001,
       "prev_close": 3.9739999771118164,
-      "as_of": "2026-12-11T03:39:15+00:00",
+      "as_of": "2026-12-11T21:59:55+00:00",
       "ytd_base": 3.618000030517578,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 4.230999946594238,
-      "yoy_base_date": "2025-12-11"
+      "yoy_base": 4.11299991607666,
+      "yoy_base_date": "2025-12-12"
     },
     "shipping": {
       "ticker": "BDRY",
       "label": "Dry Bulk Shipping (proxy)",
       "unit": "ETF $",
       "group": "freight",
-      "price": 13.48,
-      "prev_close": 13.880000114440918,
-      "as_of": "2026-12-10T21:00:00+00:00",
+      "price": 13.67,
+      "prev_close": 13.479999542236328,
+      "as_of": "2026-12-11T21:00:00+00:00",
       "ytd_base": 8.460000038146973,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 8.84000015258789,
-      "yoy_base_date": "2025-12-11"
+      "yoy_base": 8.680000305175781,
+      "yoy_base_date": "2025-12-12"
     },
     "resin_broad": {
       "series_id": "WPU066",
