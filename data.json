@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T03:42:05.688759+00:00",
+  "fetched_at": "2026-12-13T02:18:17.590480+00:00",
   "commodities": {
     "copper": {
       "ticker": "HG=F",
@@ -58,7 +58,7 @@
       "label": "Natural Gas",
       "unit": "$/MMBtu",
       "group": "energy",
-      "price": 4.001,
+      "price": 3.971,
       "prev_close": 3.9739999771118164,
       "as_of": "2026-12-11T21:59:55+00:00",
       "ytd_base": 3.618000030517578,
