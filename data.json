@@ -1,122 +1,101 @@
 {
-  "fetched_at": "2026-12-24T17:26:18.014285+00:00",
+  "fetched_at": "2026-12-25T17:23:20.575836+00:00",
   "commodities": {
     "copper": {
       "ticker": "HG=F",
       "label": "Copper",
       "unit": "$/lb",
       "group": "metals",
-      "price": 5.517,
+      "price": 5.5135,
       "prev_close": 5.410999774932861,
-      "as_of": "2026-12-24T17:15:39+00:00",
+      "as_of": "2026-12-24T18:44:55+00:00",
       "ytd_base": 5.639999866485596,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 5.498499870300293,
-      "yoy_base_date": "2025-12-24"
+      "yoy_base": 5.766499996185303,
+      "yoy_base_date": "2025-12-26"
     },
     "aluminum": {
       "ticker": "ALI=F",
       "label": "Aluminum",
       "unit": "$/ton",
       "group": "metals",
-      "price": 2636.0,
+      "price": 2644.5,
       "prev_close": 2756.25,
-      "as_of": "2026-12-24T16:15:06+00:00",
+      "as_of": "2026-12-24T18:34:59+00:00",
       "ytd_base": 2938.0,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 2865.75,
-      "yoy_base_date": "2025-12-24"
+      "yoy_base": 2924.75,
+      "yoy_base_date": "2025-12-26"
     },
     "steel": {
       "ticker": "HRC=F",
       "label": "Steel (HRC)",
       "unit": "$/ton",
       "group": "metals",
-      "price": 1472.0,
+      "price": 1466.0,
       "prev_close": 1416.0,
       "as_of": "2026-12-24T17:05:01+00:00",
       "ytd_base": 940.0,
       "ytd_base_date": "2026-01-02",
       "yoy_base": 906.0,
-      "yoy_base_date": "2025-12-24"
+      "yoy_base_date": "2025-12-26"
     },
     "crude_oil": {
       "ticker": "CL=F",
       "label": "Crude Oil (WTI)",
       "unit": "$/bbl",
       "group": "energy",
-      "price": 81.09,
+      "price": 80.93,
       "prev_close": 81.29000091552734,
-      "as_of": "2026-12-24T17:16:14+00:00",
+      "as_of": "2026-12-24T18:44:59+00:00",
       "ytd_base": 57.31999969482422,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 58.349998474121094,
-      "yoy_base_date": "2025-12-24"
+      "yoy_base": 56.7400016784668,
+      "yoy_base_date": "2025-12-26"
     },
     "natural_gas": {
       "ticker": "NG=F",
       "label": "Natural Gas",
       "unit": "$/MMBtu",
       "group": "energy",
-      "price": 3.118,
+      "price": 3.125,
       "prev_close": 3.5429999828338623,
-      "as_of": "2026-12-24T17:16:14+00:00",
+      "as_of": "2026-12-24T18:44:59+00:00",
       "ytd_base": 3.618000030517578,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 4.242000102996826,
-      "yoy_base_date": "2025-12-24"
+      "yoy_base": 4.366000175476074,
+      "yoy_base_date": "2025-12-26"
     },
     "shipping": {
       "ticker": "BDRY",
       "label": "Dry Bulk Shipping (proxy)",
       "unit": "ETF $",
       "group": "freight",
-      "price": 14.89,
+      "price": 14.86,
       "prev_close": 14.829999923706055,
-      "as_of": "2026-12-24T17:09:37+00:00",
+      "as_of": "2026-12-24T18:00:00+00:00",
       "ytd_base": 8.460000038146973,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 8.770000457763672,
-      "yoy_base_date": "2025-12-24"
+      "yoy_base": 8.75,
+      "yoy_base_date": "2025-12-26"
     },
     "resin_broad": {
       "series_id": "WPU066",
       "label": "Plastic Resins & Materials (PPI)",
       "group": "resins",
-      "value": 287.29,
-      "period": "November 2026",
-      "prev_value": 282.49,
-      "prev_period": "October 2026",
-      "ytd_base": 252.962,
-      "ytd_base_period": "January 2026",
-      "yoy_base": 257.278,
-      "yoy_base_period": "November 2025"
+      "error": "BLS status: REQUEST_NOT_PROCESSED ['Request could not be serviced, as the daily threshold for total number of requests allocated to the user with registration key  has been reached.']"
     },
     "resin_thermo": {
       "series_id": "WPU0662",
       "label": "Thermoplastic Resins incl. PP/PE/ABS (PPI)",
       "group": "resins",
-      "value": 290.373,
-      "period": "November 2026",
-      "prev_value": 285.179,
-      "prev_period": "October 2026",
-      "ytd_base": 254.169,
-      "ytd_base_period": "January 2026",
-      "yoy_base": 258.016,
-      "yoy_base_period": "November 2025"
+      "error": "BLS status: REQUEST_NOT_PROCESSED ['Request could not be serviced, as the daily threshold for total number of requests allocated to the user with registration key  has been reached.']"
     },
     "brass": {
       "series_id": "PCU429930429930213",
       "label": "Brass Scrap (Yellow, PPI)",
       "group": "metals",
-      "value": 1174.277,
-      "period": "November 2026",
-      "prev_value": 1194.434,
-      "prev_period": "October 2026",
-      "ytd_base": 879.254,
-      "ytd_base_period": "January 2026",
-      "yoy_base": 813.132,
-      "yoy_base_period": "November 2025"
+      "error": "BLS status: REQUEST_NOT_PROCESSED ['Request could not be serviced, as the daily threshold for total number of requests allocated to the user with registration key  has been reached.']"
     }
   }
 }
