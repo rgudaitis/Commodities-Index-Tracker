@@ -1,70 +1,70 @@
 {
-  "fetched_at": "2026-12-26T16:39:04.902802+00:00",
+  "fetched_at": "2026-12-27T17:05:23.613762+00:00",
   "commodities": {
     "copper": {
       "ticker": "HG=F",
       "label": "Copper",
       "unit": "$/lb",
       "group": "metals",
-      "price": 5.5135,
+      "price": 5.5125,
       "prev_close": 5.410999774932861,
       "as_of": "2026-12-24T18:44:55+00:00",
       "ytd_base": 5.639999866485596,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 5.766499996185303,
-      "yoy_base_date": "2025-12-26"
+      "yoy_base": 5.490499973297119,
+      "yoy_base_date": "2025-12-29"
     },
     "aluminum": {
       "ticker": "ALI=F",
       "label": "Aluminum",
       "unit": "$/ton",
       "group": "metals",
-      "price": 2644.5,
+      "price": 2624.5,
       "prev_close": 2756.25,
       "as_of": "2026-12-24T18:34:59+00:00",
       "ytd_base": 2938.0,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 2924.75,
-      "yoy_base_date": "2025-12-26"
+      "yoy_base": 2835.5,
+      "yoy_base_date": "2025-12-29"
     },
     "steel": {
       "ticker": "HRC=F",
       "label": "Steel (HRC)",
       "unit": "$/ton",
       "group": "metals",
-      "price": 1466.0,
+      "price": 1472.0,
       "prev_close": 1416.0,
       "as_of": "2026-12-24T17:05:01+00:00",
       "ytd_base": 940.0,
       "ytd_base_date": "2026-01-02",
       "yoy_base": 906.0,
-      "yoy_base_date": "2025-12-26"
+      "yoy_base_date": "2025-12-29"
     },
     "crude_oil": {
       "ticker": "CL=F",
       "label": "Crude Oil (WTI)",
       "unit": "$/bbl",
       "group": "energy",
-      "price": 80.93,
+      "price": 80.63,
       "prev_close": 81.29000091552734,
       "as_of": "2026-12-24T18:44:59+00:00",
       "ytd_base": 57.31999969482422,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 56.7400016784668,
-      "yoy_base_date": "2025-12-26"
+      "yoy_base": 58.08000183105469,
+      "yoy_base_date": "2025-12-29"
     },
     "natural_gas": {
       "ticker": "NG=F",
       "label": "Natural Gas",
       "unit": "$/MMBtu",
       "group": "energy",
-      "price": 3.125,
+      "price": 3.126,
       "prev_close": 3.5429999828338623,
       "as_of": "2026-12-24T18:44:59+00:00",
       "ytd_base": 3.618000030517578,
       "ytd_base_date": "2026-01-02",
-      "yoy_base": 4.366000175476074,
-      "yoy_base_date": "2025-12-26"
+      "yoy_base": 4.686999797821045,
+      "yoy_base_date": "2025-12-29"
     },
     "shipping": {
       "ticker": "BDRY",
