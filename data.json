@@ -1,18 +1,18 @@
 {
-  "fetched_at": "2026-12-31T18:10:04.300849+00:00",
+  "fetched_at": "2027-01-01T18:30:46.052433+00:00",
   "commodities": {
     "copper": {
       "ticker": "HG=F",
       "label": "Copper",
       "unit": "$/lb",
       "group": "metals",
-      "price": 6.048,
+      "price": 6.026,
       "prev_close": 5.432499885559082,
-      "as_of": "2026-12-31T17:04:59+00:00",
-      "ytd_base": 5.639999866485596,
-      "ytd_base_date": "2026-01-02",
-      "yoy_base": 5.630000114440918,
-      "yoy_base_date": "2025-12-31"
+      "as_of": "2026-12-31T21:59:59+00:00",
+      "ytd_base": null,
+      "ytd_base_date": null,
+      "yoy_base": 5.639999866485596,
+      "yoy_base_date": "2026-01-02"
     },
     "aluminum": {
       "ticker": "ALI=F",
@@ -22,10 +22,10 @@
       "price": 2547.75,
       "prev_close": 2631.25,
       "as_of": "2026-12-31T16:15:13+00:00",
-      "ytd_base": 2938.0,
-      "ytd_base_date": "2026-01-02",
-      "yoy_base": 2906.25,
-      "yoy_base_date": "2025-12-31"
+      "ytd_base": null,
+      "ytd_base_date": null,
+      "yoy_base": 2938.0,
+      "yoy_base_date": "2026-01-02"
     },
     "steel": {
       "ticker": "HRC=F",
@@ -34,50 +34,50 @@
       "group": "metals",
       "price": 1487.0,
       "prev_close": 1461.0,
-      "as_of": "2026-12-31T17:02:58+00:00",
-      "ytd_base": 940.0,
-      "ytd_base_date": "2026-01-02",
-      "yoy_base": 935.0,
-      "yoy_base_date": "2025-12-31"
+      "as_of": "2026-12-31T21:26:00+00:00",
+      "ytd_base": null,
+      "ytd_base_date": null,
+      "yoy_base": 940.0,
+      "yoy_base_date": "2026-01-02"
     },
     "crude_oil": {
       "ticker": "CL=F",
       "label": "Crude Oil (WTI)",
       "unit": "$/bbl",
       "group": "energy",
-      "price": 80.94,
+      "price": 80.64,
       "prev_close": 76.36000061035156,
-      "as_of": "2026-12-31T17:04:56+00:00",
-      "ytd_base": 57.31999969482422,
-      "ytd_base_date": "2026-01-02",
-      "yoy_base": 57.41999816894531,
-      "yoy_base_date": "2025-12-31"
+      "as_of": "2026-12-31T21:59:58+00:00",
+      "ytd_base": null,
+      "ytd_base_date": null,
+      "yoy_base": 57.31999969482422,
+      "yoy_base_date": "2026-01-02"
     },
     "natural_gas": {
       "ticker": "NG=F",
       "label": "Natural Gas",
       "unit": "$/MMBtu",
       "group": "energy",
-      "price": 2.674,
+      "price": 2.697,
       "prev_close": 2.747999906539917,
-      "as_of": "2026-12-31T17:04:57+00:00",
-      "ytd_base": 3.618000030517578,
-      "ytd_base_date": "2026-01-02",
-      "yoy_base": 3.686000108718872,
-      "yoy_base_date": "2025-12-31"
+      "as_of": "2026-12-31T21:59:39+00:00",
+      "ytd_base": null,
+      "ytd_base_date": null,
+      "yoy_base": 3.618000030517578,
+      "yoy_base_date": "2026-01-02"
     },
     "shipping": {
       "ticker": "BDRY",
       "label": "Dry Bulk Shipping (proxy)",
       "unit": "ETF $",
       "group": "freight",
-      "price": 15.608,
+      "price": 15.55,
       "prev_close": 15.5,
-      "as_of": "2026-12-31T18:08:34+00:00",
-      "ytd_base": 8.460000038146973,
-      "ytd_base_date": "2026-01-02",
-      "yoy_base": 8.770000457763672,
-      "yoy_base_date": "2025-12-31"
+      "as_of": "2026-12-31T21:00:00+00:00",
+      "ytd_base": null,
+      "ytd_base_date": null,
+      "yoy_base": 8.460000038146973,
+      "yoy_base_date": "2026-01-02"
     },
     "resin_broad": {
       "series_id": "WPU066",
@@ -89,8 +89,8 @@
       "prev_period": "October 2026",
       "ytd_base": 252.962,
       "ytd_base_period": "January 2026",
-      "yoy_base": 257.278,
-      "yoy_base_period": "November 2025"
+      "yoy_base": null,
+      "yoy_base_period": null
     },
     "resin_thermo": {
       "series_id": "WPU0662",
@@ -102,8 +102,8 @@
       "prev_period": "October 2026",
       "ytd_base": 254.169,
       "ytd_base_period": "January 2026",
-      "yoy_base": 258.016,
-      "yoy_base_period": "November 2025"
+      "yoy_base": null,
+      "yoy_base_period": null
     },
     "brass": {
       "series_id": "PCU429930429930213",
@@ -115,8 +115,8 @@
       "prev_period": "October 2026",
       "ytd_base": 879.254,
       "ytd_base_period": "January 2026",
-      "yoy_base": 813.132,
-      "yoy_base_period": "November 2025"
+      "yoy_base": null,
+      "yoy_base_period": null
     }
   }
 }
